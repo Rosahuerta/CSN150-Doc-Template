@@ -1,8 +1,8 @@
 # Cybersecurity : CSN150
-Project: ESP32 XXXXXXXX
+Project: ESP32-CAM Set and Arduino Installation
 
 ## Purpose
-Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner". 
+The purpose of this project is to set up Arduino IDE and learn how to use the ESP32-CAM. 
 
 ## Equipment
 * [ESP32Cam](https://www.amazon.com/Aideepen-ESP32-CAM-Bluetooth-ESP32-CAM-MB-Arduino/dp/B08P2578LV/ref=sr_1_3?crid=4FY0ECFW0ZX7&keywords=ESP32+Cam&qid=1678902050&sprefix=esp32+cam%2Caps%2C240&sr=8-3)
@@ -18,13 +18,17 @@ Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner".
 ##### AI GPTs used
 
 ## Steps I followed
-1. Write the steps you followed here.  This way you can keep track of where you might have messed up if the project does not work. 
+1. I created a fork of my professor's GitHub repository.
+2. I downloaded Arduino IDE 2.3.10 for macOS Intel.
+3. I installed Arduino IDE on my MacBook Pro.
+4. I opened Arduino IDE to check that it was working.
+5. I took a screenshot of the installed program.
 
 ## Problems and Solutions
-Note your problems or errors here.  Google any error you may come across, and not what you tried (even if it does not work), and what was the final answer. Document your errors and solutions that worked for you.  
+I did not have any problems installing Arduino IDE.
 
-**Problem:** E (485) camera: Camera probe failed with error 0x105(ESP_ERR_NOT_FOUND)
-Camera init failed with error 0x105
+**Problem:** 
+
 **Solution:**
 
 ### Example Problem
