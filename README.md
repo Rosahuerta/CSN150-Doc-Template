@@ -36,3 +36,32 @@ I did not have any problems installing Arduino IDE.
 **Solution:** Camera drivers were incorrect I needed to install the driver: [https://www.wch-ic.com/downloads/CH341SER_ZIP.html](https://github.com/martin-ger/esp32_nat_router).  I used file, "CH341SER.ZIP" and it worked.
 
 ## Final Report
+
+## ESP32-CAM Camera Firmware Setup
+
+### Purpose
+The purpose of this lab was to configure the ESP32-CAM and test its camera using Arduino IDE.
+
+### Steps Completed
+1. Connected my ESP32-CAM to my MacBook using a USB data cable.
+2. Opened Arduino IDE and selected the AI Thinker ESP32-CAM board.
+3. Opened the CameraWebServer example.
+4. Selected CAMERA_MODEL_AI_THINKER in the board_config.h file.
+5. Entered my Wi-Fi network name and password in the Arduino sketch.
+6. Verified the code and uploaded it successfully to the ESP32-CAM.
+7. Opened the Serial Monitor at 115200 baud.
+8. Confirmed that the camera connected to Wi-Fi and displayed the Camera Ready message.
+9. Opened the camera's IP address in Google Chrome.
+10. Tested the camera and changed the resolution to VGA (640 × 480).
+
+### Results
+The ESP32-CAM successfully connected to Wi-Fi and displayed images in the web browser. I tested the camera and saved a screenshot showing that it was working.
+
+### Conclusion
+This lab helped me understand how to configure an ESP32-CAM, upload camera firmware, and access the camera through a web browser.
+
+
+
+
+
+
