@@ -65,3 +65,40 @@ This lab helped me understand how to configure an ESP32-CAM, upload camera firmw
 
 
 
+## ESP32-CAM Wi-Fi Access Point Project
+
+### Purpose
+The purpose of this lab was to configure my ESP32-CAM as a Wi-Fi access point and access its camera through a web browser.
+
+### Equipment
+- ESP32-CAM
+- USB data cable
+- MacBook Pro
+- Arduino IDE 2.3.10
+
+### Steps Completed
+1. Connected my ESP32-CAM to my MacBook using a USB cable.
+2. Opened Arduino IDE and selected the AI Thinker ESP32-CAM board.
+3. Created a separate copy of the CameraWebServer project.
+4. Changed the Wi-Fi network name to ESP32-Rosa.
+5. Configured a password for the new Wi-Fi network.
+6. Changed WiFi.begin() to WiFi.softAP().
+7. Updated the code to display the access point IP address.
+8. Verified the code and uploaded it to the ESP32-CAM.
+9. Opened the Serial Monitor at 115200 baud.
+10. Confirmed that the access point started with IP address 192.168.4.1.
+11. Connected my MacBook to the ESP32-Rosa Wi-Fi network.
+12. Opened 192.168.4.1 in Google Chrome.
+13. Started the camera stream and confirmed that it worked.
+14. Saved screenshots of the process and results.
+
+### Problems and Solutions
+**Problem:** The Arduino code did not compile because I typed WiFi.softAp() incorrectly.
+
+**Solution:** I corrected it to WiFi.softAP(), using uppercase A and P. After that, the code compiled successfully.
+
+### Results
+My ESP32-CAM successfully created its own Wi-Fi network called ESP32-Rosa. I connected my MacBook to this network and accessed the camera using the IP address 192.168.4.1. The camera displayed images in Google Chrome.
+
+### Final Report
+In this project, I learned how to configure an ESP32-CAM as a wireless access point. I also learned how to modify Arduino code, fix a compilation error, and access the camera without connecting to my home Wi-Fi network. The project worked successfully.
