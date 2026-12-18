@@ -102,3 +102,50 @@ My ESP32-CAM successfully created its own Wi-Fi network called ESP32-Rosa. I con
 
 ### Final Report
 In this project, I learned how to configure an ESP32-CAM as a wireless access point. I also learned how to modify Arduino code, fix a compilation error, and access the camera without connecting to my home Wi-Fi network. The project worked successfully.
+## CSN150 Final Project: ESP32-CAM Secure Local Wi-Fi Camera
+
+### Project Overview
+For my CSN150 final project, I chose to create a local Wi-Fi camera using an ESP32-CAM. The goal is to connect to the camera through a password-protected Wi-Fi network without using my home Wi-Fi network.
+
+### Equipment and Resources
+- ESP32-CAM (AI Thinker)
+- ESP32-CAM-MB USB adapter
+- USB data cable
+- MacBook Pro
+- Arduino IDE
+- Google Chrome
+
+Tutorial: https://randomnerdtutorials.com/esp32-cam-access-point-ap-web-server/
+
+### Installation and Configuration
+1. Connected the ESP32-CAM to my MacBook using the USB adapter and data cable.
+2. Opened Arduino IDE and the CameraWebServer example.
+3. Saved a separate copy of the project.
+4. Configured the ESP32-CAM to create its own Wi-Fi network named ESP32-Rosa.
+5. Added a password to protect the Wi-Fi network.
+6. Changed the Wi-Fi connection code to use WiFi.softAP().
+7. Updated the code to display the access point IP address.
+8. Verified and uploaded the code to the ESP32-CAM.
+9. Opened the Serial Monitor and confirmed the IP address was 192.168.4.1.
+10. Connected my MacBook to the ESP32-Rosa Wi-Fi network.
+11. Opened http://192.168.4.1 in Google Chrome.
+12. Started the camera stream and verified that the video worked.
+
+### Troubleshooting
+The code initially failed to compile because I typed WiFi.softAP() incorrectly. After correcting the capitalization, the code compiled and uploaded successfully.
+
+### Results
+The ESP32-CAM successfully created a password-protected local Wi-Fi network. I connected my MacBook and viewed the live camera stream in Google Chrome.
+
+### Security Considerations
+The Wi-Fi password restricts access to the camera's wireless network. However, this project does not provide encrypted video streaming or complete camera security. It is intended as a local educational demonstration.
+
+### Screenshots and Evidence
+The project screenshots document:
+- Successful Arduino IDE upload.
+- Serial Monitor showing the access point IP address.
+- MacBook connected to ESP32-Rosa.
+- Camera web interface displaying the live stream.
+
+### Conclusion
+This project helped me learn how to configure a wireless access point, modify Arduino code, troubleshoot a compilation error, and test a local network camera. The ESP32-CAM worked successfully during my testing.
